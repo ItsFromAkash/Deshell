@@ -1,0 +1,9 @@
+[package]
+name = "deshell"
+version = "0.1.0"
+edition = "2024"
+description = "Meka mage aluth CLI tool eka"
+license = "Apache-2.0"
+repository = "https://github.com"
+
+[dependencies]
